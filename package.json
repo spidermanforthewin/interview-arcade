@@ -1,0 +1,33 @@
+{
+  "name": "interview-arcade",
+  "version": "1.0.0",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/**/*.test.ts",
+    "content:report": "tsx scripts/content-report.ts",
+    "content:validate": "tsx scripts/content-validate.ts",
+    "content:check": "npm run content:validate && npm run content:report"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@supabase/supabase-js": "^2.112.2",
+    "expo": "~54.0.0",
+    "expo-linear-gradient": "~15.0.7",
+    "expo-linking": "~8.0.12",
+    "expo-status-bar": "~3.0.8",
+    "expo-web-browser": "~15.0.11",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-google-mobile-ads": "^15.6.0",
+    "react-native-url-polyfill": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.0",
+    "tsx": "^4.19.2",
+    "typescript": "~5.9.2"
+  },
+  "private": true
+}

@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Interview Arcade",
+    "slug": "interview-arcade",
+    "version": "1.0.0",
+    "scheme": "interviewarcade",
+    "icon": "./assets/interview-arcade-icon.png",
+    "splash": {
+      "image": "./assets/interview-arcade-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B1020"
+    },
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.codeblue.interviewarcade",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/interview-arcade-icon.png",
+        "backgroundColor": "#0B1020"
+      }
+    },
+    "plugins": [
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-3940256099942544~3347511713",
+          "iosAppId": "ca-app-pub-3940256099942544~1458002511"
+        }
+      ],
+      "expo-web-browser"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "6cfaa03f-3fad-4dd6-b905-4a06986efe3a"
+      }
+    }
+  }
+}
